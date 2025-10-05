@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Secret</title>
+</head>
+<style>
+      *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Poppins', sans-serif;
+    }
+
+
+    body{
+        background-color: rgb(169, 166, 166);
+    }
+
+    .container{
+        max-width: 1200px;
+        margin: auto;
+        padding: 20px;
+    }
+
+    .navber{
+        background-color: rgb(80, 5, 20);
+        height: 70px;
+        width: 100%;
+        border-radius: 50px;
+    }
+    .navber ul{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+    }
+
+    li a{
+        display: block;
+        color: rgb(172, 171, 170);
+        text-align: center;
+        padding: 15px 40px;
+        text-decoration: none;
+        font-size: 35px;
+    }
+    li a:hover{
+        color: rgb(164, 10, 41);
+    }
+
+    .heading{
+        text-align: center;
+        margin-top: 50px;
+        font-size: 35px;
+        font-weight: bold;
+        transition: ease-in-out 2s all ; 
+    }
+
+    .navber  img{
+        width: 50px;
+        height: 50px;
+        box-sizing: border-box;
+        border-radius: 30px;
+    }
+
+    .images{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    
+        .footer{
+            height: 80%;
+              background:  #3c0302; 
+            color: #fff;
+            text-align: center;
+            padding: 25px;
+            margin-top: 20px;
+        }
+    
+    .items{
+        display: flex;
+        justify-content: space-around;
+        /* align-items: self-end; */
+        list-style-type: none;
+    }
+
+    .items li:hover{
+       text-decoration: underline;
+       color: red;
+       cursor: pointer;
+    }
+    
+
+@media screen and (max-width: 750px) {
+  .items {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  .items li{
+    padding: 2px;
+  }
+
+} 
+
+  @media screen and (max-width: 1200px) {
+        .container {
+            padding-left: 30px;
+            padding-right: 30px;
+        }
+    }
+
+      @media screen and (max-width: 685px) {
+
+        .navber ul {
+            flex-direction: column;
+        }
+        .navber {
+            height: 18%;
+            width: 100%;
+            background-color: none;
+            background-image: url("/images/cold1.jpg");
+            background-size: contain;
+        }
+    }
+    
+</style>
+<body>
+    <div class="navber">
+        <ul>
+            <img  src="./images/logo.png" alt="foods world">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="cold.html">Coldring</a></li>
+             <li><a href="spicy.html">Spicy Club</a></li>
+        </ul>
+    </div>
+    <div class="container">
+
+        <div class="heading">
+            <h2>Spicy Foods😋</h2>
+        </div>
+        <div class="images">
+            <img src="burger.jpg"  alt="" >
+            <img src="noddle.jpg"  alt="" >
+            <img src="spicy2.jpg"  alt="" >
+            <img src="spicy.jpg"  alt=""  >
+            <img src="broast.png"  alt="" >
+            <img src="pasta.jpg"  alt=""  >
+            <img src="pizza.jpg"  alt=""  >
+            <img src="biryani.jpg" alt="" >
+            <img src="karahi.jpg"  alt="" >
+            <img src="food1.jpg"  alt=""  >
+        </div>
+           <div class="footer">
+             <div>
+                <ul class="items">
+                    <li>food secret</li>
+                    <li>Food Lover</li>
+                    <li>Food order</li>
+                    <li>Food and Coldring</li>
+                    <li>Food price</li>
+                </ul>
+             </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Secret</title>
+</head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+        background-color: rgb(169, 166, 166);
+    }
+
+
+
+    .container {
+        max-width: 1200px;
+        margin: auto;
+        padding: 20px;
+    }
+
+    .navber {
+        background-color: rgb(80, 5, 20);
+        height: 70px;
+        width: 100%;
+        border-radius: 50px;
+    }
+
+    .navber ul {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+    }
+
+    li a {
+        display: block;
+        color: rgb(172, 171, 170);
+        text-align: center;
+        padding: 15px 40px;
+        text-decoration: none;
+        font-size: 35px;
+    }
+
+    li a:hover {
+        color: rgb(164, 10, 41);
+    }
+
+    .heading {
+        text-align: center;
+        margin-top: 50px;
+        font-size: 35px;
+        font-weight: bold;
+        color: rgb(84, 3, 3);
+
+    }
+
+    .navber img {
+        width: 55px;
+        height: 55px;
+        box-sizing: border-box;
+        border-radius: 35px;
+        border: transparent;
+    }
+
+
+    .right img {
+        border: none;
+        width: 110%;
+        height: 95%;
+    }
+
+    /* 
+    .container .left {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+        justify-content: center;
+    } */
+
+    .hero {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        padding-top: 100px;
+        padding-bottom: 100px;
+        gap: 50px;
+    }
+
+    .recipy {
+        font-size: 30px;
+        font-weight: bold;
+        padding: 20px 20px;
+    }
+
+    .instruction {
+        font-size: 30px;
+        font-weight: bold;
+        padding: 20px 20px;
+    }
+
+    .link a{
+        text-decoration: none;
+        color: #9b100d;
+        font-size: 20px;
+    }
+    .link a:hover{
+        text-decoration: underline;
+        color: #b04d4b;
+    }
+
+    .Ingrediants {
+        font-size: 15px;
+        font-weight: 500;
+        margin: 10px 10px;
+    }
+
+    .para {
+        font-size: 20px;
+        font-weight: 500;
+    }
+
+    .name {
+        color: darkred;
+    }
+
+    @media screen and (max-width: 1200px) {
+        .container {
+            padding-left: 30px;
+            padding-right: 30px;
+        }
+    }
+
+    @media (max-width: 2000px) {
+        .hamburger {
+            display: flex;
+        }
+    }
+
+
+    @media screen and (max-width: 950px) {
+        .hero {
+            display: grid;
+            grid-template-columns: 1fr;
+            /* grid-gap: 20px;
+            gap: 20px;
+            padding-left: 30px;
+            padding-right: 30px; */
+        }
+
+  
+
+        .right img {
+            width: 100%;
+            height: 100%;
+        }
+
+    }
+
+    @media screen and (max-width: 685px) {
+
+        .navber ul {
+            flex-direction: column;
+        }
+        .navber {
+            height: 18%;
+            width: 100%;
+            background-color: none;
+            background-image: url("/images/cold1.jpg");
+            background-size: contain;
+        }
+    }
+
+    .footer {
+        /* width: 30%; */
+        height: 80%;
+        background: #2e0302;
+        color: #fff;
+        text-align: center;
+        padding: 25px;
+        margin-top: 20px;
+    }
+
+    .items {
+        display: flex;
+        justify-content: space-around;
+        /* align-items: self-end; */
+        list-style-type: none;
+    }
+
+    .items li:hover {
+        text-decoration: underline;
+        color: red;
+        cursor: pointer;
+    }
+
+
+
+    @media screen and (max-width: 750px) {
+        .items {
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .items li {
+            padding: 2px;
+        }
+
+    }
+</style>
+
+<body>
+    <div class="navber">
+        <ul>
+            <img src="logo.png" alt="foods world">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="cold.html">Coldring</a></li>
+            <li><a href="spicy.html">Spicy Club</a></li>
+        </ul>
+
+    </div>
+
+    <div class="container">
+
+        <div class="heading">
+            <h2>Welcome to the Food Secret 🤫 😋</h2>
+        </div>
+        <div class="hero">
+            <div class="left">
+                <div class="recipy">
+                    <h1 class="name">Chicken broast </h1>
+                    <h2 class="name">Ingrediants</h2>
+                    <ul class="Ingrediants">
+                        <li>Chicken leg peice</li>
+                        <li>All-purpose flour</li>
+                        <li>Cornstarch (for extra crispiness)</li>
+                        <li>Salt</li>
+                        <li>Black pepper</li>
+                        <li>Paprika</li>
+                        <li>Garlic powder</li>
+                        <li>Cayenne pepper (optional)</li>
+                        <li>Baking powder (for extra crispiness)</li>
+                    </ul>
+                </div>
+                <div class="link">
+                    <a href="https://youtu.be/L1DvPeTAL10?si=jWfSogW5Cla_AZjT" target="_blank">Chicken Broast KFC Style || How to freeze chicken broast after coating</a>
+                </div>
+                <div>
+                    <h2 class="name">Cooking Instruction</h2>
+                    <p class="para">1 Soak basmati rice in water for 20 minutes. Drain.and cooked rice in boiling water
+                        for 6-10 minutes. Drain. Set aside.</p>
+                    <p class="para">2 Mean while heat oil in a wok or large frying pan over high heat. Add garlic and
+                        sauté for 1 minute or until aromatic. Add chicken cubs,vegetables.</p>
+                    <p class="para">3 Stir fry for 3-4 minutes or until tender. Stir in cooked rice.
+                        Add soy sauce, white vinegar and ground black pepper. Stir fry for 3 minutes.</p>
+                    <p class="para">4
+                        Garnish with chopped spring onions and hot chilli sauce.
+                        Now vegetable fried rice ready.</p>
+                </div>
+            </div>
+            <div class="right">
+                <img src="food1.jpg" alt="Borast">
+            </div>
+        </div>
+        <div class="hero">
+            <div class="left">
+                <div class="recipy">
+                    <h1 class="name">Pasta</h1>
+                    <h2 class="name">Ingrediants</h2>
+                    <ul class="Ingrediants">
+                        <li>oil</li>
+                        <li>pasta</li>
+                        <li>yougurt</li>
+                        <li>Salt</li>
+                        <li>Vagetable</li>
+                        <li>Paprika</li>
+                        <li>Garlic powder</li>
+                        <li>Cayenne pepper (optional)</li>
+                        <li>Baking powder (for extra crispiness)</li>
+                    </ul>
+                </div>
+                 <div class="link">
+                    <a href="https://youtu.be/FXK3taqlF1M?si=9WEARP7WC8ES6hy_" target="_blank">Marry Me Chicken Pasta Recipe by Food Fusion</a>
+                </div>
+                <div>
+                    <h2 class="name">Cooking Instruction</h2>
+                    <p class="para">
+                        1 ready to learn how to make pasta? Check out this step-by-step guide first, and then find the
+                        full recipe at the bottom of this post
+                    </p>
+                    <p class="para">
+                        2 Set the dough piece onto a countertop or work surface. Fold both short ends in to meet in the
+                        center, then fold the dough in half to form a rectangle (see photo above).
+                    </p>
+                    <p class="para">
+                        3 Run the dough through the pasta roller three times on level 2, three times on level 3, and one
+                        time each on levels 4, 5, and 6.
+                    </p>
+                    <p class="para">
+                        4 Repeat with remaining dough.
+                    </p>
+                </div>
+            </div>
+            <div class="right">
+                <img src="pasta.jpg" alt="Borast">
+            </div>
+        </div>
+        <div class="hero">
+            <div class="left">
+                <div class="recipy">
+                    <h1 class="name">Beef Biryani</h1>
+                    <h2 class="name">Ingrediants</h2>
+                    <ul class="Ingrediants">
+                        <li>Beef</li>
+                        <li>Oil</li>
+                        <li>Biryani Rice</li>
+                        <li>Salt</li>
+                        <li>Vagetable</li>
+                        <li>Masalen</li>
+                        <li>Shan Packet</li>
+                        <li>yougurt</li>
+                        <li>etc</li>
+                    </ul>
+                </div>
+                 <div class="link">
+                    <a href="https://youtu.be/uFa6urPkK4c?si=d9GXswOCv_rf-Ohf" target="_blank">Restaurant Style Biryani Recipe By Food Fusion (Eid Special)</a>
+                 </div>
+                <div>
+                    <h2 class="name">Cooking Instruction</h2>
+                    <p class="para">1 Rinse rice in cold water, and soak in cold water for at least 2 hours (can soak
+                        for up to 4 hours).</p>
+                    <p class="para">2 Heat oil in a large vessel over medium-high heat. Add sliced onions and sauté
+                        until golden brown, 5 to 10 minutes.</p>
+                    <p class="para">3 Transfer half of the browned onions to a paper towel lined plate and set aside.
+                        These will be used when the biryani is being layered.</p>
+                    <p class="para">4] Returning to the cooking onions, add ginger garlic paste and beef, and sauté
+                        until the beef has a good sear on it, about 3 to 5 minutes. Reduce heat and add tomatoes, cover,
+                        and cook until the beef is tender and the onions and tomatoes have cooked down into a thick
+                        paste, about 1½ to 2 hours. Add splashes of water and stir as necessary to help tenderize the
+                        meat and to prevent burning at the bottom of the pot.</p>
+
+                </div>
+            </div>
+            <div class="right">
+                <img src="biryani.jpg" alt="Biryani">
+            </div>
+        </div>
+        <div class="hero">
+            <div class="left">
+                <div class="recipy">
+                    <h1 class="name">Pasta</h1>
+                    <h2 class="name">Ingrediants</h2>
+                    <ul class="Ingrediants">
+                        <li>oil</li>
+                        <li>pasta</li>
+                        <li>yougurt</li>
+                        <li>Salt</li>
+                        <li>Vagetable</li>
+                        <li>Paprika</li>
+                        <li>Garlic powder</li>
+                        <li>Cayenne pepper (optional)</li>
+                        <li>Baking powder (for extra crispiness)</li>
+                    </ul>
+                </div>
+              <div class="link">
+                    <a href="https://youtu.be/FXK3taqlF1M?si=9WEARP7WC8ES6hy_" target="_blank">Pasta new recipy in Food secret </a>
+                </div>
+                <div>
+                    <h2 class="name">Cooking Instruction</h2>
+                    <p class="para">
+                        1 ready to learn how to make pasta? Check out this step-by-step guide first, and then find the
+                        full recipe at the bottom of this post
+                    </p>
+                    <p class="para">
+                        2 Set the dough piece onto a countertop or work surface. Fold both short ends in to meet in the
+                        center, then fold the dough in half to form a rectangle (see photo above).
+                    </p>
+                    <p class="para">
+                        3 Run the dough through the pasta roller three times on level 2, three times on level 3, and one
+                        time each on levels 4, 5, and 6.
+                    </p>
+                    <p class="para">
+                        4 Repeat with remaining dough.
+                    </p>
+                </div>
+            </div>
+            <div class="right">
+                <img src="pasta.jpg" alt="pasta">
+            </div>
+        </div>
+        <div class="hero">
+            <div class="left">
+                <div class="recipy">
+                    <h1 class="name">Chicken Karahi</h1>
+                    <h2 class="name">Ingrediants</h2>
+                    <ul class="Ingrediants">
+                        <li>Chicken</li>
+                        <li>Oil</li>
+                        <li>hara masala</li>
+                        <li>Salt</li>
+                        <li>Vagetable</li>
+                        <li>Masalen</li>
+                        <li>Shan karahi Packet</li>
+                        <li>yougurt</li>
+                        <li>etc</li>
+                    </ul>
+                </div>
+                 <div class="link">
+                    <a href="https://youtu.be/3d6DrdOEuY4?si=b46osnWKJMo-ykff" target="_blank">Highway Style Afghani Chicken Karahi Recipe By Food Fusion (Ramazan Special)</a>
+                </div>
+                <div>
+                    <h2 class="name">Cooking Instruction</h2>
+                    <p class="para">1 Dice the chicken into 1" bite-sized cubes.</p>
+                    <p class="para">2 Set a wok or large pan over high heat and add the oil.</p>
+                    <p class="para">3 Add the garlic and ginger paste and sauté for 30 seconds to bloom and release
+                        their flavors.</p>
+                    <p class="para">4 Stir all the spices into the sauce.</p>
+
+                </div>
+            </div>
+            <div class="right">
+                <img src="karahi.jpg" alt="Karahi">
+            </div>
+        </div>
+        <div class="hero">
+            <div class="left">
+                <div class="recipy">
+                    <h1 class="name">Bbq Tikka Pizza</h1>
+                    <h2 class="name">Ingrediants</h2>
+                    <ul class="Ingrediants">
+                        <li>Chicken</li>
+                        <li>Oil</li>
+                        <li>qubes</li>
+                        <li>Salt</li>
+                        <li>Vagetable</li>
+                        <li>Masalen</li>
+                        <li>Shan Tikka masala</li>
+                        <li>etc</li>
+                    </ul>
+                </div>
+                 <div class="link">
+                    <a href="https://youtu.be/mHipexNOAq4?si=ovOFXYzMB83A478s" target="_blank">Chicken Fajita Thin Crust Pizza Recipe By Food Fusion</a>
+                </div>
+                <div>
+                    <h2 class="name">Cooking Instruction</h2>
+                    <p class="para">1 Divide dough in two halves and shape into balls if using two pans. Keep as one
+                        mass if baking on one large sheet pan..</p>
+                    <p class="para">2 Add all ingredients to the cup of an immersion blender or small food processor and
+                        blend until smooth, 1-2 minutes.</p>
+                    <p class="para">3 This pan pizza can handle a bit more topping than its Neapolitan granddaddy or
+                        even its New York uncle. I found about 3 tablespoons of our tomato sauce just right. Use the
+                        back of a tablespoon to spread the sauce!</p>
+                    <p class="para">4 Stir all the spices into the sauce.</p>
+
+                </div>
+            </div>
+            <div class="right">
+                <img src="pizza.jpg" alt="Pizza">
+            </div>
+        </div>
+        <div class="hero">
+            <div class="left">
+                <div class="recipy">
+                    <h1 class="name">Burger</h1>
+                    <h2 class="name">Ingrediants</h2>
+                    <ul class="Ingrediants">
+                        <li>Beef Kheema</li>
+                        <li>Oil</li>
+                        <li>Bun</li>
+                        <li>vagetable</li>
+                        <li></li>
+                        <li>Masalen</li>
+                        <li>Shan Tikka masala</li>
+                        <li>etc</li>
+                    </ul>
+                </div>
+                 <div class="link">
+                    <a href="https://youtu.be/01X8ix0SNBg?si=j76EfwiwH41GogDL" target="_blank">Chapli kabab burger recipy bye Foods secret</a>
+                </div>
+                <div>
+                    <h2 class="name">Cooking Instruction</h2>
+                    <p class="para">1 Divide dough in two halves and shape into balls if using two pans. Keep as one
+                        mass if baking on one large sheet pan..</p>
+                    <p class="para">2 Add all ingredients to the cup of an immersion blender or small food processor and
+                        blend until smooth, 1-2 minutes.</p>
+                    <p class="para">3 This pan pizza can handle a bit more topping than its Neapolitan granddaddy or
+                        even its New York uncle. I found about 3 tablespoons of our tomato sauce just right. Use the
+                        back of a tablespoon to spread the sauce!</p>
+                    <p class="para">4 Stir all the spices into the sauce.</p>
+
+                </div>
+            </div>
+            <div class="right">
+                <img src="burger.jpg" alt="Pizza">
+            </div>
+        </div>
+        <div class="footer">
+            <div>
+                <ul class="items">
+                    <li>food secret</li>
+                    <li>Food Lover</li>
+                    <li>Food order</li>
+                    <li>Food and Coldring</li>
+                    <li>Food price</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+
+
+    <script>
+        // Toggle mobile menu
+        function toggleMenu() {
+            const mobileMenu = document.getElementById('mobileMenu');
+            mobileMenu.classList.toggle('active');
+        }
+    </script>
+</body>
+
+</html>
